@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>香薰小铺 · 天然手工蜡烛</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Arial", sans-serif;
+        }
+
+        body {
+            background-color: #fdfbf7;
+            color: #3d3d3d;
+            line-height: 1.6;
+        }
+
+        /* 导航栏 */
+        nav {
+            padding: 20px;
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+            color: #6b4f42;
+        }
+
+        /* 头部横幅 */
+        .banner {
+            text-align: center;
+            padding: 60px 20px;
+            background-color: #f6eee3;
+        }
+
+        .banner h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+            color: #5a4439;
+        }
+
+        .banner p {
+            font-size: 16px;
+            color: #777;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* 商品区域 */
+        .products {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-img {
+            height: 220px;
+            background-color: #f0e6d9;
+        }
+
+        .card-info {
+            padding: 20px;
+        }
+
+        .card-title {
+            font-size: 18px;
+            margin-bottom: 6px;
+        }
+
+        .card-desc {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 12px;
+        }
+
+        .price {
+            font-size: 20px;
+            font-weight: bold;
+            color: #b88658;
+        }
+
+        .btn {
+            margin-top: 12px;
+            display: inline-block;
+            padding: 8px 16px;
+            background-color: #6b4f42;
+            color: white;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        /* 底部 */
+        footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 14px;
+            color: #999;
+            background-color: #f6eee3;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- 导航 -->
+<nav>香薰小铺 · 手工蜡烛</nav>
+
+<!-- 头部 -->
+<div class="banner">
+    <h1>天然大豆蜡 · 温柔治愈</h1>
+    <p>每一款都是手工浇注，无烟安全，给家里带来温暖的香气与氛围</p>
+</div>
+
+<!-- 商品列表 -->
+<div class="products">
+    <div class="card">
+        <div class="card-img"></div>
+        <div class="card-info">
+            <div class="card-title">木质雪松</div>
+            <div class="card-desc">干净清冷 · 适合书房卧室</div>
+            <div class="price">¥69</div>
+            <a href="#" class="btn">立即购买</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-img"></div>
+        <div class="card-info">
+            <div class="card-title">白桃乌龙</div>
+            <div class="card-desc">清甜果香 · 少女感氛围</div>
+            <div class="price">¥69</div>
+            <a href="#" class="btn">立即购买</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-img"></div>
+        <div class="card-info">
+            <div class="card-title">海盐香草</div>
+            <div class="card-desc">温柔奶甜 · 治愈放松</div>
+            <div class="price">¥79</div>
+            <a href="#" class="btn">立即购买</a>
+        </div>
+    </div>
+</div>
+
+<!-- 底部 -->
+<footer>© 2025 香薰小铺 - 手工制作 · 用心生活</footer>
+
+</body>
+</html>
